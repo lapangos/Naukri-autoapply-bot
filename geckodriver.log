@@ -1,0 +1,170 @@
+1653042225533	geckodriver	INFO	Listening on 127.0.0.1:53060
+1653042230113	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "53061" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\nisha\\AppData\\Local\\Temp\\rust_mozprofile8FsT9W"
+1653042230829	Marionette	INFO	Marionette enabled
+DevTools listening on ws://localhost:53061/devtools/browser/f9644944-6cb8-48b3-8e38-144869a020e9
+1653042233558	Marionette	INFO	Listening on port 53080
+Read port: 53080
+1653042233743	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1653042283512	Marionette	INFO	Stopped listening on port 53080
+console.warn: TopSitesFeed: Failed to fetch data from Contile server: NetworkError when attempting to fetch resource.
+1653044708948	geckodriver	INFO	Listening on 127.0.0.1:54574
+1653044713349	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "54575" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\nisha\\AppData\\Local\\Temp\\rust_mozprofilePaEIZ4"
+1653044714052	Marionette	INFO	Marionette enabled
+DevTools listening on ws://localhost:54575/devtools/browser/a0e2c2a2-53ab-474a-897b-896914b24a8b
+1653044716404	Marionette	INFO	Listening on port 54592
+Read port: 54592
+1653044716641	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/modules/PromiseWorker.jsm, line 106: Error: Could not get children of file(C:\Users\nisha\AppData\Local\Temp\rust_mozprofilePaEIZ4\thumbnails) because it does not exist
+JavaScript error: resource://gre/modules/PromiseWorker.jsm, line 106: Error: Could not get children of file(C:\Users\nisha\AppData\Local\Temp\rust_mozprofilePaEIZ4\thumbnails) because it does not exist
+1653142556219	geckodriver	INFO	Listening on 127.0.0.1:59579
+1653142560707	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "59580" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\nisha\\AppData\\Local\\Temp\\rust_mozprofile8pChiZ"
+1653142561600	Marionette	INFO	Marionette enabled
+DevTools listening on ws://localhost:59580/devtools/browser/be8bb4df-c3cd-4db2-91d2-95a98f28f826
+1653142562923	Marionette	INFO	Listening on port 59600
+Read port: 59600
+1653142563014	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/modules/PromiseWorker.jsm, line 106: Error: Could not get children of file(C:\Users\nisha\AppData\Local\Temp\rust_mozprofile8pChiZ\thumbnails) because it does not exist
+JavaScript error: https://static.naukimg.com/s/5/105/j/recentSearch_v5.min.js, line 1: TypeError: d.searchVsCont[a] is undefined
+console.warn: LoginRecipes: "getRecipes: falling back to a synchronous message for:" "https://www.naukri.com"
+console.warn: LoginRecipes: "getRecipes: falling back to a synchronous message for:" "https://www.naukri.com"
+console.warn: LoginRecipes: "getRecipes: falling back to a synchronous message for:" "https://www.naukri.com"
+console.warn: LoginRecipes: "getRecipes: falling back to a synchronous message for:" "https://www.naukri.com"
+console.warn: LoginRecipes: "getRecipes: falling back to a synchronous message for:" "https://www.naukri.com"
+JavaScript warning: https://pagead2.googlesyndication.com/bg/AAcrpHDydyl_zLrsUqLIoJaIpM6fuyfNuw3JGtq9cUA.js line 1 > eval line 5714 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+console.warn: LoginRecipes: "getRecipes: falling back to a synchronous message for:" "https://www.naukri.com"
+console.warn: LoginRecipes: "getRecipes: falling back to a synchronous message for:" "https://www.naukri.com"
+console.warn: LoginRecipes: "getRecipes: falling back to a synchronous message for:" "https://www.naukri.com"
+console.warn: LoginRecipes: "getRecipes: falling back to a synchronous message for:" "https://www.naukri.com"
+console.warn: LoginRecipes: "getRecipes: falling back to a synchronous message for:" "https://www.naukri.com"
+JavaScript warning: https://pagead2.googlesyndication.com/bg/AAcrpHDydyl_zLrsUqLIoJaIpM6fuyfNuw3JGtq9cUA.js line 1 > eval line 5976 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://pagead2.googlesyndication.com/bg/AAcrpHDydyl_zLrsUqLIoJaIpM6fuyfNuw3JGtq9cUA.js line 1 > eval line 2973 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+1653143365617	geckodriver	INFO	Listening on 127.0.0.1:61369
+1653143370288	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "61370" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\nisha\\AppData\\Local\\Temp\\rust_mozprofilesqj9xM"
+1653143370863	Marionette	INFO	Marionette enabled
+DevTools listening on ws://localhost:61370/devtools/browser/bdec76b5-4b52-4e80-b85d-bcb488d37ba4
+1653143372814	Marionette	INFO	Listening on port 61390
+Read port: 61390
+1653143372869	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/modules/PromiseWorker.jsm, line 106: Error: Could not get children of file(C:\Users\nisha\AppData\Local\Temp\rust_mozprofilesqj9xM\thumbnails) because it does not exist
+1653143421854	geckodriver	INFO	Listening on 127.0.0.1:61464
+1653143426599	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "61465" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\nisha\\AppData\\Local\\Temp\\rust_mozprofileESmtXn"
+1653143427122	Marionette	INFO	Marionette enabled
+DevTools listening on ws://localhost:61465/devtools/browser/45bde878-c9e8-4cbe-9a25-3ee184ff8f9f
+1653143428607	Marionette	INFO	Listening on port 61485
+Read port: 61485
+1653143428734	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: resource://gre/modules/PromiseWorker.jsm, line 106: Error: Could not get children of file(C:\Users\nisha\AppData\Local\Temp\rust_mozprofileESmtXn\thumbnails) because it does not exist
+JavaScript warning: https://pagead2.googlesyndication.com/bg/AAcrpHDydyl_zLrsUqLIoJaIpM6fuyfNuw3JGtq9cUA.js line 1 > eval line 5222 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+
+###!!! [Parent][PBackgroundParent] Error: RunMessage(msgname=PMessagePort::Msg_Close) Channel closing: too late to send/recv, messages will be lost
+
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript warning: https://pagead2.googlesyndication.com/bg/AAcrpHDydyl_zLrsUqLIoJaIpM6fuyfNuw3JGtq9cUA.js line 1 > eval line 4775 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript warning: https://pagead2.googlesyndication.com/bg/AAcrpHDydyl_zLrsUqLIoJaIpM6fuyfNuw3JGtq9cUA.js line 1 > eval line 1733 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://pagead2.googlesyndication.com/bg/AAcrpHDydyl_zLrsUqLIoJaIpM6fuyfNuw3JGtq9cUA.js line 1 > eval line 603 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+
+###!!! [Parent][PBackgroundParent] Error: RunMessage(msgname=PMessagePort::Msg_Close) Channel closing: too late to send/recv, messages will be lost
+
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript error: https://www.naukri.com/myapply/saveApply?strJobsarr=200522005253&applytype=single&resId=92977023&ApplyMode=1&logstr=--jobsearchDesk-6-F-0-1--16531434377932155-&id=&src=&reqId=&response=&questData=&multiApplyResp={%22200522005253%22:200}&https_apply=&jquery=1&edup=&applySrc=jobsearchDesk&isMobile=&actualDomain=www.naukri.com&interest=&https_apply=&cb=&fb=&appreqid=&ip=2405:201:1:aa34:ec72:8663:86c2:a1eb&webApp=&jobTitle=T%20&%20T%20%20-%20Project%20Manager line 1 > injectedScript, line 1: NS_ERROR_UNEXPECTED: 
+
+###!!! [Parent][PBackgroundParent] Error: Send(msgname=PMessagePort::Msg___delete__) Channel closing: too late to send/recv, messages will be lost
+
+1653143652040	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:235:19
+TimedPromise@chrome://remote/content/marionette/sync.js:220:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+
+###!!! [Parent][PBackgroundParent] Error: Send(msgname=PMessagePort::Msg___delete__) Channel closing: too late to send/recv, messages will be lost
+
+1653143671960	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:235:19
+TimedPromise@chrome://remote/content/marionette/sync.js:220:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1653143681988	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:235:19
+TimedPromise@chrome://remote/content/marionette/sync.js:220:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1653143691467	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:235:19
+TimedPromise@chrome://remote/content/marionette/sync.js:220:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1653143708176	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:235:19
+TimedPromise@chrome://remote/content/marionette/sync.js:220:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+JavaScript warning: https://static.naukimg.com/s/7/121/j/main.95402637.min.js, line 1: unreachable code after return statement
+JavaScript warning: https://static.naukimg.com/s/7/121/j/main.95402637.min.js, line 1: unreachable code after return statement
+
+###!!! [Parent][PBackgroundParent] Error: RunMessage(msgname=PMessagePort::Msg_Close) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Parent][PBackgroundParent] Error: RunMessage(msgname=PMessagePort::Msg_Close) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Parent][PBackgroundParent] Error: RunMessage(msgname=PMessagePort::Msg_Close) Channel closing: too late to send/recv, messages will be lost
+
+1653143862083	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:235:19
+TimedPromise@chrome://remote/content/marionette/sync.js:220:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+1653211181022	geckodriver	INFO	Listening on 127.0.0.1:63803
+1653211184059	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "63804" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\prash\\AppData\\Local\\Temp\\rust_mozprofilelzKzT2"
+1653211315339	geckodriver	INFO	Listening on 127.0.0.1:63905
+1653211318353	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "63906" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\prash\\AppData\\Local\\Temp\\rust_mozprofileyikzVo"
+1653211318660	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\prash\\AppData\\Local\\Temp\\rust_mozprofileyikzVo\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:63906/devtools/browser/aa9cd85a-b787-4fa4-acf6-d2aa1774963b
+1653211320419	Marionette	INFO	Listening on port 63932
+Read port: 63932
+1653211322072	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://www.naukri.com/Nr5eqXgTpZ7i/JM/MexwJdI3uL/7N1J8SVmEzw5/DVUXRgE/Ig/cfSnsqcmw, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://pagead2.googlesyndication.com/bg/AAcrpHDydyl_zLrsUqLIoJaIpM6fuyfNuw3JGtq9cUA.js line 1 > eval line 3460 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+1653211410984	geckodriver	INFO	Listening on 127.0.0.1:64039
+1653211414031	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "64040" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\prash\\AppData\\Local\\Temp\\rust_mozprofileYh1rz2"
+1653211414342	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\prash\\AppData\\Local\\Temp\\rust_mozprofileYh1rz2\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:64040/devtools/browser/e4c9cc4d-9e58-41d1-9b46-7cc1f3900541
+1653211416102	Marionette	INFO	Listening on port 64059
+Read port: 64059
+1653211416256	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.error: services.settings: 
+  main/query-stripping Signature failed  InvalidSignatureError: Invalid content signature (main/query-stripping)
+console.error: services.settings: 
+  main/query-stripping local data was corrupted
+console.warn: services.settings: main/query-stripping Signature verified failed. Retry from scratch
+console.error: services.settings: 
+  main/query-stripping Signature failed again InvalidSignatureError: Invalid content signature (main/query-stripping)
+JavaScript warning: https://pagead2.googlesyndication.com/bg/arPbY-3YgYGr_MCC2cNf3gMi8SxKBb_Vamoqi1J17n4.js line 1 > eval line 2186 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://www.naukri.com/Nr5eqXgTpZ7i/JM/MexwJdI3uL/7N1J8SVmEzw5/DVUXRgE/Ig/cfSnsqcmw, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+1653211503328	geckodriver	INFO	Listening on 127.0.0.1:64175
+1653211506361	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "64176" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\prash\\AppData\\Local\\Temp\\rust_mozprofileCYzeHq"
+1653211506684	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\prash\\AppData\\Local\\Temp\\rust_mozprofileCYzeHq\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:64176/devtools/browser/f78d5d11-df4d-48d9-a4c2-8f303c0b1577
+1653211508370	Marionette	INFO	Listening on port 64197
+Read port: 64197
+1653211508563	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://www.naukri.com/Nr5eqXgTpZ7i/JM/MexwJdI3uL/7N1J8SVmEzw5/DVUXRgE/Ig/cfSnsqcmw, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: , line 0: uncaught exception: undefined
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript warning: https://pagead2.googlesyndication.com/bg/arPbY-3YgYGr_MCC2cNf3gMi8SxKBb_Vamoqi1J17n4.js line 1 > eval line 1669 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+console.warn: LoginRecipes: "getRecipes: falling back to a synchronous message for:" "https://www.naukri.com"
+JavaScript error: , line 0: TypeError: NetworkError when attempting to fetch resource.
+JavaScript warning: https://pagead2.googlesyndication.com/bg/arPbY-3YgYGr_MCC2cNf3gMi8SxKBb_Vamoqi1J17n4.js line 1 > eval line 4812 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://pagead2.googlesyndication.com/bg/arPbY-3YgYGr_MCC2cNf3gMi8SxKBb_Vamoqi1J17n4.js line 1 > eval line 7621 > eval line 1 > eval line 1 > eval, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+console.warn: LoginRecipes: "getRecipes: falling back to a synchronous message for:" "https://www.naukri.com"
+JavaScript warning: https://www.naukri.com/Nr5eqXgTpZ7i/JM/MexwJdI3uL/7N1J8SVmEzw5/DVUXRgE/Ig/cfSnsqcmw, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript error: https://static.naukimg.com/s/7/109/j/main.b64f487e.min.js, line 1: ChunkLoadError: Loading chunk 44 failed.
+(error: https://static.naukimg.com/s/7/109/j/vendors~chatbot.0fa744b0.min.js)
+JavaScript warning: https://www.naukri.com/Nr5eqXgTpZ7i/JM/MexwJdI3uL/7N1J8SVmEzw5/DVUXRgE/Ig/cfSnsqcmw, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+console.warn: LoginRecipes: "getRecipes: falling back to a synchronous message for:" "https://www.naukri.com"
